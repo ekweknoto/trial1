@@ -1,0 +1,96 @@
+{
+  "collectionName": "Projects",
+  "description": "Portfolio projects collection for the website",
+  "fields": [
+    {
+      "name": "_id",
+      "type": "text",
+      "description": "Unique identifier (auto-generated)",
+      "required": true
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "description": "Project title",
+      "required": true
+    },
+    {
+      "name": "category",
+      "type": "text",
+      "description": "Project category display name (e.g., 'Thermal Insulation')",
+      "required": true
+    },
+    {
+      "name": "categorySlug",
+      "type": "text",
+      "description": "Project category slug for filtering (e.g., 'thermal-insulation')",
+      "required": true
+    },
+    {
+      "name": "area",
+      "type": "text",
+      "description": "Project area/size (e.g., '5,000 m²' or '400 pintu')",
+      "required": true
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "description": "Project main image",
+      "required": true
+    },
+    {
+      "name": "featured",
+      "type": "boolean",
+      "description": "Whether this project is featured",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "order",
+      "type": "number",
+      "description": "Display order (lower numbers appear first)",
+      "required": false,
+      "default": 0
+    },
+    {
+      "name": "description",
+      "type": "richText",
+      "description": "Detailed project description (optional, for detail page)",
+      "required": false
+    },
+    {
+      "name": "client",
+      "type": "text",
+      "description": "Client name (optional)",
+      "required": false
+    },
+    {
+      "name": "year",
+      "type": "number",
+      "description": "Project completion year (optional)",
+      "required": false
+    },
+    {
+      "name": "location",
+      "type": "text",
+      "description": "Project location (optional)",
+      "required": false
+    }
+  ],
+  "categories": {
+    "all": "Semua Proyek",
+    "pu-foam-spray": "PU Foam Spray",
+    "pu-foam-inject": "PU Foam Inject",
+    "waterproofing": "Waterproofing",
+    "intumescent-paint": "Intumescent Paint",
+    "thermal-insulation": "Thermal Insulation"
+  },
+  "notes": [
+    "To create this collection in Wix:",
+    "1. Go to CMS (Content Manager) in your Wix dashboard",
+    "2. Click 'Create New Collection'",
+    "3. Name it 'Projects'",
+    "4. Add the fields listed above with their corresponding types",
+    "5. Set permissions: Content Manager can create, update, delete; Site members can read"
+  ]
+}
